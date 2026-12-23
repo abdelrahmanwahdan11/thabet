@@ -1,0 +1,6 @@
+.env
+.env.*
+!.env.example
+*.log
+*.zip
+VERCEL_DEPLOY_AR.md

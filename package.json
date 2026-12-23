@@ -1,0 +1,10 @@
+{
+  "name": "thabit-ar-vercel",
+  "version": "4.0.0",
+  "private": true,
+  "type": "module",
+  "description": "THABIT (ثابت) — Production-ready Vercel deployment package (Flutter Web + Three.js WebXR + Serverless Meshy v2 Gateway)",
+  "engines": {
+    "node": ">=20"
+  }
+}
