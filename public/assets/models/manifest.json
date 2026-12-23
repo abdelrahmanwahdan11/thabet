@@ -1,0 +1,126 @@
+{
+  "schemaVersion": 2,
+  "generatedAt": "2026-12-23T10:36:42.466Z",
+  "assets": [
+    {
+      "id": "demo_chair_modern",
+      "category": "furniture",
+      "titleAr": "كرسي استرخاء عصري",
+      "titleEn": "Modern Lounge Chair",
+      "filename": "chair_modern.glb",
+      "url": "assets/models/chair_modern.glb",
+      "thumbUrl": "assets/models/thumbs/chair_modern.png",
+      "name": "Modern Lounge Chair",
+      "fileSize": 34556,
+      "sha256": "70f51ffe4342673c339908203245479477f3290f29cef28cac97d7f5c9c563d4",
+      "triangleCount": 924,
+      "vertexCount": 1104,
+      "boundsMeters": {
+        "width": 0.562,
+        "height": 0.825,
+        "depth": 0.549
+      },
+      "materialsCount": 3
+    },
+    {
+      "id": "demo_coffee_table",
+      "category": "furniture",
+      "titleAr": "طاولة قهوة إسكندنافية",
+      "titleEn": "Scandinavian Coffee Table",
+      "filename": "coffee_table.glb",
+      "url": "assets/models/coffee_table.glb",
+      "thumbUrl": "assets/models/thumbs/coffee_table.png",
+      "name": "Scandinavian Coffee Table",
+      "fileSize": 29940,
+      "sha256": "9000f0535509f0b455b5debece9519dea91e5684dacc26ada9b43b275c035403",
+      "triangleCount": 864,
+      "vertexCount": 924,
+      "boundsMeters": {
+        "width": 1.152,
+        "height": 0.4333,
+        "depth": 0.648
+      },
+      "materialsCount": 3
+    },
+    {
+      "id": "demo_bookshelf_arch",
+      "category": "furniture",
+      "titleAr": "وحدة رفوف معمارية",
+      "titleEn": "Minimalist Studio Shelf",
+      "filename": "bookshelf_arch.glb",
+      "url": "assets/models/bookshelf_arch.glb",
+      "thumbUrl": "assets/models/thumbs/bookshelf_arch.png",
+      "name": "Minimalist Studio Shelf",
+      "fileSize": 18996,
+      "sha256": "29cc668d2d4fbef789301a5fa9cee3cd42dde948be1c3af511f416851cb25406",
+      "triangleCount": 380,
+      "vertexCount": 560,
+      "boundsMeters": {
+        "width": 0.804,
+        "height": 1.483,
+        "depth": 0.3234
+      },
+      "materialsCount": 4
+    },
+    {
+      "id": "demo_vase_ceramic",
+      "category": "decor",
+      "titleAr": "مزهرية خزفية مضلعة",
+      "titleEn": "Fluted Ceramic Vase",
+      "filename": "vase_ceramic.glb",
+      "url": "assets/models/vase_ceramic.glb",
+      "thumbUrl": "assets/models/thumbs/vase_ceramic.png",
+      "name": "Fluted Ceramic Vase",
+      "fileSize": 31128,
+      "sha256": "e295453c429a0688b053153064ddc899ab5326400cce1352ea01fc7f8251ef82",
+      "triangleCount": 1488,
+      "vertexCount": 850,
+      "boundsMeters": {
+        "width": 0.2265,
+        "height": 0.34,
+        "depth": 0.2265
+      },
+      "materialsCount": 2
+    },
+    {
+      "id": "demo_desk_lamp",
+      "category": "lighting",
+      "titleAr": "مصباح مكتب معماري",
+      "titleEn": "Architectural Desk Lamp",
+      "filename": "desk_lamp.glb",
+      "url": "assets/models/desk_lamp.glb",
+      "thumbUrl": "assets/models/thumbs/desk_lamp.png",
+      "name": "Architectural Desk Lamp",
+      "fileSize": 55152,
+      "sha256": "2c16436d5bc4abbb3328e0760501e3680519a444f62e7f928ef9013743bdacc5",
+      "triangleCount": 2392,
+      "vertexCount": 1592,
+      "boundsMeters": {
+        "width": 0.19,
+        "height": 0.471,
+        "depth": 0.2861
+      },
+      "materialsCount": 3
+    },
+    {
+      "id": "demo_calibration_cube",
+      "category": "calibration",
+      "titleAr": "مكعب معايرة مكانية (20 سم)",
+      "titleEn": "Spatial Calibration Cube (20cm)",
+      "filename": "calibration_cube.glb",
+      "url": "assets/models/calibration_cube.glb",
+      "thumbUrl": "assets/models/thumbs/calibration_cube.png",
+      "name": "AR Calibration Cube 20cm",
+      "fileSize": 15748,
+      "sha256": "fb9eb71f7c322133fa411bc23e53b31a22ca10a1dc791b5f1d2bdef797df4641",
+      "triangleCount": 216,
+      "vertexCount": 432,
+      "boundsMeters": {
+        "width": 0.225,
+        "height": 0.225,
+        "depth": 0.225
+      },
+      "materialsCount": 5
+    }
+  ]
+}
